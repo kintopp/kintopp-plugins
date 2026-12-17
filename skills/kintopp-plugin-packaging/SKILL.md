@@ -96,6 +96,8 @@ symlink you loaded it through). Its `README.md` lists the plugins and the instal
      item on one line. ChatGPT's skill page keeps line breaks inside a paragraph, so a
      wrapped SKILL.md shows as broken lines. Unwrap an existing skill, and add a test
      that fails on a wrapped paragraph.
+   - **SKILL.md `description` caps at 1024 characters.** Over that, upload to claude.ai or
+     Claude Desktop rejects the skill. Measure the folded value, not the raw YAML.
    - **Don't invite users to edit the plugin's skill.** An update is expected to replace
      the installed copy, edits included (inferred: install caches are keyed by version). Users who want their own instructions add a second skill or
      put them in their project's instructions; the README can say so.
