@@ -1,10 +1,10 @@
 ---
 name: kintopp-plugin-packaging
-description: Package a remote MCP server, with or without a skill, as a plugin for Claude (claude.ai, Claude Desktop, Claude Code) and ChatGPT (desktop app, Codex), and list it in the public kintopp/kintopp-plugins marketplace. Use when working in one of the sibling MCP server repos (rijksmuseum-mcp-plus, rijksmuseum-iconclass-mcp, globalise-mcp, skkg-mcp, odeuropa-eokg-mcp) and the task is to add a plugin/ folder, write .claude-plugin/plugin.json, plugin.json, .mcp.json or mcp.json, add a marketplace entry, sync the plugin's skill copy and version, raise a plugin version so installs update, explain how users install the plugin on either platform and its limits (free accounts, Codex mode only, chatgpt.com), or debug a plugin that installs but shows no skill or connector.
+description: Package a remote MCP server, with or without a skill, as a plugin for Claude (claude.ai, Claude Desktop, Claude Code) and ChatGPT (desktop app, Codex), and list it in the public kintopp/kintopp-plugins marketplace (skkg-mcp ships upload zips only and stays unlisted). Use when working in one of the sibling MCP server repos (rijksmuseum-mcp-plus, rijksmuseum-iconclass-mcp, globalise-mcp, skkg-mcp, odeuropa-eokg-mcp) and the task is to add a plugin/ folder, write .claude-plugin/plugin.json, plugin.json, .mcp.json or mcp.json, add a marketplace entry, sync the plugin's skill copy and version, raise a plugin version so installs update, explain how users install the plugin on either platform and its limits (free accounts, Codex mode only, chatgpt.com), or debug a plugin that installs but shows no skill or connector.
 license: MIT
 metadata:
   version: "0.1.0"
-  last_updated: "2026-11-23"
+  last_updated: "2026-12-17"
 ---
 
 # Packaging an MCP server as a kintopp-plugins plugin
